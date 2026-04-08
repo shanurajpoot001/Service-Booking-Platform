@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Service Booking Platform",
+    "slug": "service-booking-platform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.servicebookingplatform"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# Node / Expo
+node_modules/
+.expo/
+
+# Expo/React Native generated dirs
+frontend/android/
+frontend/ios/
+frontend/.expo/
+
+# Backend secrets
+backend/.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
